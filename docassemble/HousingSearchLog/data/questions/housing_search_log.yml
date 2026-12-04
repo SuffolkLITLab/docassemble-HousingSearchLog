@@ -417,7 +417,7 @@ field: review_prop
 ---
 id: "information about the ordinal i property"
 question: |
-  Information about the ${ordinal(i)} Property. 
+  Information about the ${ordinal(i)} property. 
 fields:
   - "**Property Address**": prop[i].info
   - "Link to online posting of property": prop[i].link
