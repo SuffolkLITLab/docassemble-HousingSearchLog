@@ -682,7 +682,7 @@ subquestion: |
 
   ${ al_user_bundle.send_button_html(show_editable_checkbox=True) }
   
-  ** You can email this form to yourself, your attorney, your housing authority worker or advocate, or anyone else using the email box above. Be sure to press "send". If you do not receive the email, please check your spam folder. **
+  ** You can email this form to yourself, your attorney, your housing authority worker or advocate, or anyone else using the email box above. Be sure to press "Send". If you do not receive the email, please check your spam folder. **
   
 progress: 100
 ---
